@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/thm-procurement-hub/',
+  base: '/THM-Testing/',
   plugins: [react(), tailwindcss()],
   build: {
     rolldownOptions: {
